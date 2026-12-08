@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#E61E1F22</color>
+    <color name="box_bg">#FF2C2D31</color>
+    <color name="box_text">#FFE8E8EA</color>
+    <color name="gemini">#FF4F8DF5</color>
+    <color name="claude">#FFD97757</color>
+    <color name="chatgpt">#FF10A37F</color>
+</resources>
