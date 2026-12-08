@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Widget</string>
+    <string name="widget_desc">Gemini, Claude, ChatGPT-এ সরাসরি লিখুন</string>
+    <string name="box_gemini">Gemini-কে লিখুন…</string>
+    <string name="box_claude">Claude-কে লিখুন…</string>
+    <string name="box_chatgpt">ChatGPT-কে লিখুন…</string>
+    <string name="ask_title">%1$s-কে জিজ্ঞেস করুন</string>
+    <string name="ask_hint">%1$s-এর জন্য লিখুন…</string>
+    <string name="empty">আগে কিছু লিখুন</string>
+    <string name="send_to">পাঠান:</string>
+</resources>
